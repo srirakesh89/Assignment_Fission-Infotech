@@ -1,0 +1,59 @@
+In order to screen your profile we want you to answer the below at the earliest.
+
+1) Are you familiar with deploying applications (ReactJS / Golang / HTML) on Linux servers?
+
+	I’m familiar with deploying applications like ReactJS and HTML on Linux servers.
+	Reactjs application i'm using 'npm'
+	Html deploy the application by using httpd. i'm installed httpd "yum install -y httpd"
+	'systemctl enable httpd' 'systemctl start httpd' 'systemctl status httpd' 
+	after created the path was /var/www/html/index.html file 
+		
+2) Do you have knowledge with GitHub for pulling or deploying code to servers?
+
+	Yes, i have strong knowledge on git and github.
+	i have the repository in github firstly set the git in locally. first clone the repository by using this command git clone repositoryurl. after modify the code or add the file in remote repository(github) we can use git pull this command was pull the code from the repository latest modified files or directories will downloaded to git.
+
+
+3) Do you have basic knowledge of web servers like Nginx or Apache2?
+	
+	I have Strong knowledge on webservers like Nginx and Apache2 also by using webhosting 
+
+4) Are you aware of DNS management (e.g., pointing a domain to a server/IP)?
+	
+	yes, Domain naming server i'm using Amazon Route53 for the record and A and AAAA for ipv4 and ipv6 cidr range calculations for ipaddress.
+
+5) Do you have basic understanding of AWS services such as EC2, S3, RDS, and IAM?
+	
+	I have strong knowledge on Aws services.
+	Ec2 stands for Elastic Compute cloud it removes the hardware devices and it makes easy and faster to deploy in the cloud to launch the instance as many of use virtual server as you need with managed storage security and networking Os AMI Instance Type EBS volumes.
+	
+	S3 stands for Simple storage services
+	s3 is an amount of memory used to store(Backup) the data in cloud as Bucket to store object wise like files,pictures,videos,data..etc
+	we have storage classes 
+	1 is for standard ( Frequently access)
+	2 is for standard- IA (Infrequently access)
+	3 is for Glacer and GlacerDeep Archieve (Archieved)
+	
+	RDS stands for Realational Database 
+	it is for create an database we have multiple databases for example mysql,Auroradb,db2,mariadb,postgresql...etc.
+	it will be create an structured format table wise create a table insert a table drop a table select a table.
+	
+	IAM stands for Identify Access Management 
+	It gives the Authentication and Autherization for the Iam users create the roles and policies to give acces to the users.
+	
+6) Do you have knowledge with Linux command line for server configuration and maintenance?
+	
+	yes, we are daily using commands like ls --> list of files or directories
+	cd --> Change directory
+	cp and mv --> copy and move to the source and destination
+	rm --> delete the files and directories
+	ps -ef --> running processor
+	top --> monitor the cpu utlization
+	yum and apt --> package managers
+	
+7) Are you familiar with setting up security groups or firewall rules in AWS to control access to servers?
+	yes, I'm familiar with Security groups
+	we can create inbound rules add the port numbers into the inbound rules it will control the traffic like ssh 22, http 80, httpd 443,jenkins 8080,custom tcp.
+	
+8) Have you previously troubleshooted errors during application deployments?
+	yes, i'm facing an issue with deployment with docker container was excited state. first i check the logs issue with docker file modify and again create docker image and docker container problem was solved it will be CMD issue.
